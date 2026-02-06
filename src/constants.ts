@@ -7,23 +7,23 @@ export const CTA_GENERAL =
   "¡Hola! Quiero información para inscribirme en STRONG GYM. ¿Me ayudan con horarios, planes y promo vigente?";
 export const CTA_OFFER =
   "¡Hola! Quiero asegurar mi cupo para la OFERTA (6 cupos): Entrenar hasta junio 2026 por S/ 200. ¿Cómo separo mi lugar?";
-
+const BASE = import.meta.env.BASE_URL;
 export const ASSETS = {
-  logo: "/assets/logo_sg.png",
-  hero: "/assets/hero.png",
-  collage: "/assets/collage.jpg",
+  logo: `${BASE}/assets/logo_sg.png`,
+  hero: `${BASE}/assets/hero.png`,
+  collage: `${BASE}/assets/collage.jpg`,
   icons: {
-    arrow: "/assets/icons/arrow.png",
-    medal: "/assets/icons/medal.png",
-    message: "/assets/icons/message.png",
-    planes: "/assets/icons/planes.png",
-    bot: "/assets/icons/bot.png",
+    arrow: `${BASE}/assets/icons/arrow.png`,
+    medal: `${BASE}/assets/icons/medal.png`,
+    message: `${BASE}/assets/icons/message.png`,
+    planes: `${BASE}/assets/icons/planes.png`,
+    bot: `${BASE}/assets/icons/bot.png`,
   },
   redes: {
-    facebook: `/assets/redes/facebook.png`,
-    instagram: `/assets/redes/instagram.png`,
-    tiktok: `/assets/redes/tik-tok.png`,
-    btn_wp: "/assets/redes/whatsapp.png",
+    facebook: `${BASE}/assets/redes/facebook.png`,
+    instagram: `${BASE}/assets/redes/instagram.png`,
+    tiktok: `${BASE}/assets/redes/tik-tok.png`,
+    btn_wp: `${BASE}/assets/redes/whatsapp.png`,
   },
 };
 

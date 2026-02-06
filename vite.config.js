@@ -7,7 +7,7 @@ import path from "path";
 export default defineConfig({
   plugins: [react()],
   // publicDir: "/",
-  base: "./",
+  base: "/strong-gym-landing/",
   css: {
     postcss: {
       plugins: [tailwind()],
